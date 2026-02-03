@@ -1,0 +1,566 @@
+TITLE: Where culture meets ecology
+URL: https://nepalitimes.com/opinion/where-culture-meets-ecology
+SCRAPED_AT: 2026-02-03 16:45:35
+
+On full-moon nights in October and the Nepali New Year in April, hundreds gather to worship at the sacred pond of Mai Pokhari in Ilam. According to legend, the pond was born thousands of years ago from the union of the holy Mai and Tamur rivers in eastern Nepal.
+Another story tells of an elderly couple whose death gave rise to a life-giving pond meant to quench human thirst. The nine corners of the pond are each believed to house a goddess capable of granting health, fertility, good harvests, and protection from landslides and storms.
+In every version, one message is constant: when people polluted the water, the goddess moved away. Fear of losing her protection still shapes how people treat the sacred water body today.
+Besides ponds, wetlands are areas that are saturated with water, permanently or seasonally, including marshes, swamps, and bogs – representing some of the world’s most biologically diverse ecosystems, with distinctive soil, plants and animals.
+In 2008, Mai Pokhari earned the status of a Ramsar site – a wetland of global importance – for its ecological significance.
+Its mid-elevation broadleaved forests provide habitat for many epiphytic orchids that grow without soil, attaching themselves to trees, and protected species such as the white-rumped vulture (Gyps bengalensis), leopard cat (Prionailurus bengalensis) and Eurasian Otter (Lutra lutra).
+For the people of the area, this is more than a wetland. It is a living mother, an ancestral guardian, and at the heart of their cultural identity. But long before it was recognised internationally, it was already being protected through belief, respect, and traditional knowledge passed quietly from one generation to the next.
+This pattern of faith-based stewardship is repeated across the Himalaya. Spirituality has shaped conservation in ways no law ever could. Fishing, hunting, and polluting wetlands and rivers are strictly forbidden, not by force but by faith.
+When erosion threatened the pond in the 1930s, villagers planted pine trees along its edges. As forest degradation increased, the community organised itself, establishing community forests in 1992 and 2001. In 2004, the area surrounding the pond was formally recognised as a religious forest –- a recognition based on local devotion rather than outside instruction.
+In the lowland forests of western Nepal, lies Ghodaghodi, a wetland complex consisting of large and shallow oxbow lake with 13 associated marshes and meadows surrounded by tropical deciduous forest on the lower slopes of the Siwalik range along the southern edge of the Himalaya. These wetlands and forests serve as a critical wildlife corridor between the lowlands and the Siwalik, supporting several globally threatened species of plants and animals, and rare wild rice.
+To the people who live around it, especially the Indigenous Tharu, Ghodaghodi is alive – a sacred presence shaped by gods, ancestors, and centuries of belief. The name Ghodaghodi, which means horse and mare, carries ancient memories. Elders tell stories of divine beings who once moved through the landscape in animal form, leaving behind a lake infused with spiritual powers.
+The waters are believed to be the dwelling place of gods and goddesses, particularly Lord Shiva. This belief has shaped how the wetland is viewed: not as property to be owned, but as a holy space to be respected. Each year during the festival of Agan Panchami, thousands of pilgrims gather at Ghodaghodi, walking barefoot along forest paths with offerings of flowers, fruits, milk, and water.
+Polluting the water or harming its creatures is believed to invite misfortune. These unwritten cultural rules have conserved the wetland for generations, long before it was declared a wetland of global importance.
+In the central highlands of Bhutan lies the Gangtey-Phobji in a wide glacial valley. The Ramsar site is the prime wintering habitat for the globally vulnerable, black-necked crane (Grus nigricollis).
+An annual festival at the Gangtey monastery welcomes the arrival of the cranes in November. Locals revere the birds as sacred messengers, and they are believed to bring blessings and prosperity. It is these beliefs that have helped preserve Bhutan’s flagship Ramsar site.
+In West Sikkim, the Khachoedpalri wetland was declared a Ramsar site in 2025. This Himalayan high-altitude wetland ecosystem and its surrounding temperate forests provide critical habitat for many species of flora and fauna, and the wetland serves as an important habitat and stopover site for migratory birds.
+But more importantly, it has religious significance as a pilgrimage site and is revered by both Buddhists and Hindus as a wish-fulfilling lake. It is these values that have supported its conservation from time immemorial.
+These wetlands are recognised internationally as Ramsar sites for their ecological and other attributes. However, the very cultural practices that preserved these wetlands, along with new external pressures, now threaten them.
+Many are now increasingly under threat due to growing human intervention – including misplaced practices such as the ritual release of exotic fish by the faithful. Some religious bodies now advise against these practices.
+Many others are drying out, silting up, or polluted by upstream activity. As these changes intensify, there is concern that not only biodiversity, but also the cultural practices and spiritual values tied to the wetlands may begin to fade.
+As we mark this year’s World Wetlands Day on 2 February with the theme ‘Wetlands and Traditional Knowledge: Celebrating Cultural Heritage’ it is a reminder that wetlands are not only ecosystems – they are rich cultural spaces.
+Traditional knowledge and belief systems have quietly conserved these wetlands for centuries, showing that when people revere nature, protection becomes a way of life. It is this profound connection, where culture nurtures ecology that we must safeguard to ensure neither wetlands nor the heritage they hold fade away.
+Sunita Chaudhary is the Biodiversity Lead at the International Centre for Integrated Mountain Development (ICIMOD).
+
+================================================================================
+
+TITLE: Fix what is broken
+URL: https://nepalitimes.com/opinion/guest-editorial/fix-what-is-broken
+SCRAPED_AT: 2026-02-03 16:45:35
+
+Inside the District Hospital in Mugu, one of Nepal’s remotest and underserved regions, hospital staff enter details of an elderly female patient with a prolapsed uterus into a computer instead of writing them into a heavy ledger like they used to.
+This may seem like a modest improvement, but it is transforming medical care in the most isolated parts of Nepal – proving that digital systems can help the country leapfrog in strengthening healthcare delivery even in the most challenging setting.
+In the past year, Nepal’s national health insurance information system experienced a major failure that exposed critical vulnerabilities. Months of insurance claims were inaccessible overnight, placing hospitals, particularly rural facilities, under critical financial strain.
+Hospitals were unable to recover claims data in a timely manner, threatening continuity of patient care. But during this, Mehelkuna Hospital and others in Karnali Province demonstrated how digital health infrastructure can build system resilience.
+Supported by an integrated electronic health record (EHR) system, this one hospital in Surkhet securely retrieved patient and claims data and resubmitted nearly 40,000 insurance claims within 15 days, safeguarding Rs8 million in revenue.
+This was a crucial policy insight that digital health records are not an optional innovation, they represent core public health infrastructure.
+The EHR initiative was launched at Bayalpata Hospital in Achham District by Nyaya Health Nepal (NHN) in 2016 and expanded to hospitals in Charikot, Aampipal and Aabu Khareni.
+It has now also been scaled across eight districts of Karnali Province, helping track patients and aligning the data with government reporting and insurance mechanisms.
+ENSURING INSURANCE
+NHN has embedded its EHR initiative within public hospitals. For example, in Karnali Province this means the Ministry of Social Development (MoSD) in Surkhet has a Dashboard which aggregates realtime data across eight district hospitals.
+Information on health outcomes of patients, service delivery, insurance utilisation are all available in real time and are at the fingertips of provincial officials. The Dashboard supports evidence-based decision-making, improves transparency in reporting, and strengthens the province’s capacity to monitor trends and identify gaps in care.
+Earlier paper-based reporting was slow, and could not be accessed or cross-referenced easily, hindering prompt planning and resource allocation.
+But digital transformation in healthcare is not just about technology. It is about system consolidation, linking service delivery, health financing, governance, and accountability through reliable and real-time data. Integrated EHRs improve transparency in insurance claims and enable evidence-based planning.
+Unaffordable medical care and out-of-pocket expenses for family members can push households into poverty. Many Nepalis migrating overseas say one push factor is the cost of care of close relatives.
+This is what makes universal health insurance so vital, but it is in crisis. The Health Insurance Board (HIB) was formed in 2016, and has now spread across all 77 districts, covering 10 million Nepalis.
+But HIB faces problems of sustainability and claims settlements. This week it asked the government to replenish Rs1 billion in funds, and the government’s TUTH Hospital has stopped treating patients covered by the HIB citing delayed reimbursement of claims.
+This underlines the need for stronger institutional autonomy, predictable financing, and enhanced operational capacity within the HIB. One way to streamline insurance and reduce risk is by embedding digital systems.
+Universal Health Coverage depends on accurate, timely, and inter-operable data flows between service delivery points and national financing mechanisms.
+Integrating EHRs with insurance platforms can significantly reduce claims backlogs, improve transparency and accountability, and enhance fiscal reliability for public hospitals.
+The experience of NHN-EHR in Karnali hospitals with digital records and insurance provides a compelling model for the rest of the country.
+Srijana Devkota is Director of Program and Partnerships at Nyaya Health Nepal (NHN).
+
+================================================================================
+
+TITLE: Political Rap
+URL: https://nepalitimes.com/here-now/political-rap
+SCRAPED_AT: 2026-02-03 16:45:35
+
+Balendra (Balen) Shah’sfirst Facebook post in 2012was a rap song about his school days. In many other YouTube videos, a younger beardless Shah raps in expletives-ridden X-rated perfornances.
+Fourteen years later,Shah was elected mayor of Kathmandu, resigned, and is now challenging a former prime minister in K P Oli’s home turf of Jhapa-5. This battle is not just about one constituency, but Nepal’s future political trajectory post-September.
+But who is this man?Shah rappedabout social issues and injustices ridiculing the establishment with profane lyrics. He crossed all boundaries, emerging as an iconoclast who has gone from critiquing the government to governance.
+After announcing his candidacy for mayor of Kathmandu in 2022, people began digging into hisrap battleagainst Litl Grizl on YouTube called Raw Barz, pioneered by the legendary rappers Yama Budhha and Kolin Rana.
+Started in 2010, in its five-year run, Raw Barz worked to give underground voices a stage to turn wordplay into reputation and rhythm into recognition. Sacar and Uniq Poet were the first to partake in the rap battle.
+Stinging lyrics and verses fired like friendly warnings were the ingredients that gave early Raw Barz its restless energy. Every line felt like a challenge, every performance like a small arena, where lyrics and delivery decided who held the floor. The crowd was lively and responsive.
+“When I saw Balen, it was love at first sight,” recalls Girish Khatiwada, one half of the duo Girish Pranil (GP) who is regarded asNepal’s first rapper. “Balen is lyrically versatile, with a sharp ear for language and a strong command of the technical elements of rap.”
+Girish used to judge alongside Shah and Lay Zy on Nepal’s first rap reality show, Nephop ko Shreepech. The mentors for the show were Mr D, Easi 12, Kavi G, Dayjen and Vyoma, all rooted in Raw Barz.
+This legacy was shaped by Yama Buddha in the 2010s, of a space that nurtured Nephop as an emancipatory culture, allowing young voices to break free from social silence, rigid norms, and limited platforms for expression.
+Shah’s debut single,Sadak Balak, released in 2012, became a foundational underground track on his official YouTube channel. In it he sings about the system that neglects a street kid facing social adversity, and demonstrates his knack for seamlessly combining music and art with social commentary.
+The same year, he released Tathya, about media manipulation, corruption, and representation. In anotherFacebook post in 2013, he wrote a rap-like verse:
+‘Balen mero nam, kaapi kalam le ladchhu mah,
+Hatiyar ko kaam, sahitya le nai garchhu mah,
+hamro desh ko shaan, ghatera achama parchu ma,
+aam Nepali bavana ko pratinidhitwa garchu mah.’
+Rough translation: I fight with pen and paper, weaponise literature and art to glorify Nepal, representing the aspirations of the Nepali people.
+Also in 2013, Balen strove for political awareness and launchedPrahari Pratikaarfeaturing Nibhaal, a ‘lyrical protest’ against police brutality. It was his response to a rule that forbade young men from letting their hair grow.
+Balidanreleased in 2019 became a hit on its re-release on YouTube a year later with 12 million views. It was a call to truth, accountability, and a criticism of corruption.
+CRITICAL LYRICS
+Shah’s socially critical lyrics took direct aim at an apathetic state and resonated with millennial youth at the time. Propelled by the social media reach of RONB, Balendra Shah was elected mayor of Kathmandu, beating candidates from powerful established parties.
+Nepal Hasekowith 10 million views on YouTube became the anthem of the September GenZ protest, propelling 35-year-old Shah himself the torchbearer of youth aspirations.
+“We used to hang out. It was around the time when Raw Barz came out,” remembers Manish Sharma, a close friend of Shah. “We later worked together on the campaign ‘We for Constitution,’ which was about urging the government to issue the Constitution of Nepal.”
+He adds: “One might call him a rapper, but I prefer to call him a poet. His lyrics were a strong part of his art.”
+Rapping is built on a set of skills that closely resemble those required in politics: timing, improvisation, argumentation and rhetoric, audience awareness, and sarcasm. A rapper must know when to strike a line, how far to push an argument, how to read the mood of listeners, and how to frame words so they leave an impact.
+Shah’s first address in Maithili at Janakpur last week on his campaign trail for the March election had all of these skills combined.
+This is not unlike New York City mayor Zohran Mamdani whose early life as a rapper under the name Young Cardamom helped shape his political instincts and debate performances.
+Rap is not a bedtime story, it is a document of contemporary society. It is often debased for its  foul language, something even Shah has been accused of in his older songs. But rap does not simply talk about violence or rage, butit is a reflection of our societyand what exists within: conflict, corruption, ambition, survival.
+“Shielding children from rap lyrics might protect innocence, but engaging with it critically can build awareness,” says Girish Khatiwada. “Rap is simply an art form like any other.”
+The rap culture is getting stronger. ST MAN’s Cinema featuring Somea is already closing in on the five-million-view mark on YouTube, while Purple’s Bhatbhatey Ma featuring Gwala hit five million in a month.
+If anything, Nepali hip-hop is not slowing down, it is accelerating, fully aware that people are tuning in, and Shah’s legacy looms large in all this.
+Shah was askedin an interviewat the World Association of the Major Metropolises in Brazil last year on how he would want to be remembered as a mayor, to which he replied: “I would love to be remembered as an honest guy, rather than a musician or an engineer or a mayor.”
+म नेपाल हासेको हेर्न चाहन्छु
+नेपाली को मन नाचेको हेर्न चाहन्छु
+म नेपाल हासेको हेर्न चाहन्छु
+नेपाली खुसिले बाचेको हेर्न चाहन्छु
+[Verse 1]
+अत्याचार, आक्रमण, अपराध, असमझदारी
+विकल्प बिहिन, बिदेशी बैंक भन्छ भिखारी
+शिकारी नेता, अभिनेता बन्छ क्रान्तिकारी
+बिगारी केटाकेटी, भोको पेट रेटि सिपाही
+अविवाहित चेलीबेटी, बोकि पेट खेपी पिटाइ
+बिताइ रात, कुटाइ घात खाएर शरीर बिकाइ
+देशको माटो नै मिठाई ठानी मैदान त्यो युद्ध को
+गिद्ध थियो जो देशको लागि, भक्त झै प्रसिद्ध भो
+निशब्द भो अवशेष बाकी, चोखो बोली जो सित थियो
+सिरजफ्त भो देशब्यापी आत्मघाती जो पबित्र थियो
+आफ्नो प्राण को आहुती, आफ्नै ज्यान को बिभुती
+लाई हिडेका सहिद को केवल नामावली बिभुसित
+कुण्ठित पिडामा डुबेकी आमालाइ के काम बिदुसी
+गरिब लाई दुई छाक नै खुसी, सरिफ लाई चाहिन्छ कुर्सी
+आमा कै सारी बेचेर धनाढ्य संगै छ पुजी
+गोजि भरी भारु, भरौ भरेर भारती को रोजि म
+[Chorus]
+म नेपाल हासेको हेर्न चाहन्छु...
+[Verse 2]
+देश एउटा सुन्दर बगैंचा होस, रंगिचंगी फुलहरु
+हरेक लाई समान गलैचा होस, सादर हरेक मुलहरु
+अनुकुल, प्रतिकुल हरु चिन्ता गर्ने भावना होस
+सामुहिक खुसी बिनाको के फाइदा त्यो चाहना को
+औचित्य के त्यो कामना को एउटा हासो फुट्न लाई
+उद्धेश्य लेउ, एक हौ हरेक हात हरु जुट्न लाई
+गरेर अब देखाउ, कालो अतीत लाई मेटाउ
+पालो हाम्रो हो भेटाउ, कल्पना गर शान्ती को
+सपना देख्ने कै पूरा हुन्छ, जागृति नै क्रान्ति हो
+विपना मा बाटो खुल्ला हुन्छ आकृतिको सालिक को
+नसोच्नु तिमी मालिक हौ र मिहिनेत गर्ने नोकर हो
+तिमिले ठोक्कर खानेछौ मानव मानवता बेगर को
+एकपटक कारण बनी हेर अरुको सानो हासो को
+उसको मुस्कान मा रमाइ हेर निस्वार्थ प्रेम साचो हो
+यो खाचो हो मायाको, पूरा भए नेपाल हास्नेछ
+एक आपस मर्म बुझिदिए हरेक क्षणमा बाच्नेछौ
+[Chorus]
+म नेपाल हासेको हेर्न चाहन्छु...
+English translation:
+I want to see Nepal smile.
+I want to see the hearts of Nepalis dance.
+I want to see Nepal smile.
+I want to see Nepalis living happily.
+[Verse 1]
+Oppression, attacks, crime, and confusion,
+No alternatives, foreign banks calling us beggars.
+Predatory leaders turn into actors, posing as revolutionaries.
+Corrupted children, hungry stomachs, wounded soldiers.
+Unmarried daughters, carrying pain, beaten and burdened,
+Nights spent enduring violence, bodies sold after suffering.
+The nation’s soil treated as sweet sacrifice, a battlefield of war,
+Those who devoured the country were praised like saints.
+Silence remains, truth buried, purity erased,
+Suicide glorified, martyrdom commercialised.
+Sacrifices reduced to lists of names,
+What comfort is that to a mother drowning in grief?
+For the poor, two meals are happiness; for the elite, power is the goal.
+Selling a mother’s sari to build wealth,
+Pockets full of Indian currency, living off others’ labour.
+[Chorus]
+I want to see Nepal smile…
+[Verse 2]
+Let the country be a beautiful garden with colorful flowers,
+Let there be equality, respect for every face.
+What is desire without shared happiness?
+What is hope if no one smiles?
+Come together, erase the dark past,
+Our turn has come, imagine peace.
+Dreams come true when awakening becomes revolution.
+Do not think you are the master and others your servants,
+Without humanity, power collapses.
+Create smiles for others, that is true love.
+If we understand each other, Nepal will smile.
+[Chorus]
+I want to see Nepal smile…
+
+================================================================================
+
+TITLE: Nepal’s AI-generated election
+URL: https://nepalitimes.com/here-now/nepal-s-ai-generated-election
+SCRAPED_AT: 2026-02-03 16:45:36
+
+During the 2022 election, populist candidates campaigned with algorithms and were elected mayors. In 2026, they are campaigning with AI-generated memes and videos.
+Four years ago, the idea that the most potent weapon in the next election in Nepal would be artificially generated clips of politicians beating each other up would have been science fiction.
+Yet, here we are: at a fever pitch of AI-based political content.
+Some are generated by the IT cells of political parties, while most are just produced and posted by young tech-savvy supporters of the new candidates. Most of them ridicule older leaders, and the predominant target is former prime minister K P Oli who was forced to resign after the September protests.
+On 20 January the TikTok account ‘iamfunnyman88’ posted a slapstick video in which former Kathmandu Mayor Balendra Shah is seen accosting ex-prime minister K P Oli with a giant bell (pictured), swinging it in Kung Fu Hustle style in what looks like Patan Darbar Square. Oli is sent splattered on the ground.
+K P Oli has become a symbol of the legacy parties and their aged leaders, and everything that is wrong with them. Balendra Shah represents the new protest candidate. The two are contesting from Jhapa-5, and it is turning out to be a prime ministerial race for 5 March.
+In another video, the RSP vs UML clash played out as a high-stakes war from the Mahabharat. Oli is a young warrior with a chiselled jaw and wearing a heavy golden armour ready to lead his followers to battle (pictured). A stylised Nepal flag flutters above him to the accompaniment of filmy dialogue.
+The videos are everywhere on TikTok, YouTube and Facebook. Many of the posts are hitting over 200,000 likes and 5 million views. Such content seems to be engaging more voters than speeches and door-to-door campaigning at the hustings. The videos are fake, but the numbers, and the attention they command, are very real.
+At first, it looked like the RSP’s digital media presence was a joke aimed at getting easy-to-access publicity via the far-reaching arms of the algorithm. But it is looking like a carefully designed strategy promoting Balen Shah as the RSP’s star player in this election.
+In 2022, it was just for the mayor of Kathmandu. This time, Balen Shah is already being promoted in these videos as a winner who has defeated the legacy politicians.
+In previous elections in Nepal, political parties used to spend lavishly on the ‘masu bhat’ strategy — feeding heavy plates of mutton curry and rice to constituents in return for votes. Ideology was swapped for immediate caloric gratification often accompanied by free-flowing alcohol.
+But surely, the new voter is too sophisticated for this. Politicians insist they have rebooted their operating systems to serve this enlightened demographic. We are talking, after all, about the generation that brought down a government over 36 hours in September.
+The assumption is that young voters today are too aware and far too proud to trade democratic agency for something as crude as a plate of steaming mutton curry and rice.
+But the question is: are voters today any different? Aren’t these social media memes digital versions of the masu bhat that delivers a dopamine rush to voters? Watching the videos is entertainment that delivers a state of bliss, a protest against what is old but no enlightenment about how to get to the new.
+The I-cannot-go-a-single-minute-without-checking-my-phone demographic has leaned firmly towards politicians whose main focus is to be a social media star first, and an accountable politician second. More than 70% of Nepalis have smartphones now and most are hooked on data plans. The public has acquired a taste for a different kind of masu bhat - the digital kind.
+Instead of being made to slurp up the free spicy, fatty goat curry with deep guttural satisfaction, voters are being made to swallow easy-to-digest online clips to make serious voting decisions.
+After all, it is more fun than paying attention to a candidate’s policy proposals and actually thinking critically about the candidates.
+TURNING POINT
+An important moment for the evolution of this digital masu bhat is the 2020 pandemic. It was just six years ago that the entire population was cut off from physical interaction. The phone screen became the sole mediator of social existence.
+Technology changes what we see as important, and this prolonged immersion fundamentally alters our perception of reality, training us to accept the flattened, binary logic of the algorithm as a substitute for the complex, multisensory texture of political reality. What is on the phone has started to dictate the questions we ask and the answers we accept. If it is not on the phone, it is starting to look irrelevant. The memes manufacture consent.
+Gerontocratic politicians habituated to legacy media have not fathomed the implications of this new virtual world. Everyone has been swayed by a good story since the beginning of time. Now, the phone has allowed millions of Nepalis to tell, retell, consume, and remix stories that would traditionally have huge barriers to entry.
+Consider the vegetable vendor killing time between customers, Gen-Z youth with no memory of the Maoist conflict, or the grandad who cannot distinguish an AI video from real footage.
+When they finally step into the voting booth, what is guiding their hand? Is it a careful calculus of policy proposals, demonstrated competence, and leadership integrity? Or is it the cumulative impact of those AI-generated dopamine hits they have been fed on a loop?
+This digital fog of war cuts both ways. In a twist of supreme irony, actual footage of candidates behaving badly is now routinely dismissed as ‘AI-generated’ by their PR teams. This was a convenient get-out-of-jail-free card that Balen’s camp used when a video of him shoving cadres went viral.
+Meanwhile, completely fabricated tear-jerkers of old leaders like Prachanda weeping are consumed by the public as gospel truth. We have arrived at a point where the inconvenient real is dismissed as a glitch, and the emotional fake is embraced as history.
+In Society of the Spectacle, Guy Debord argued that images eventually replace real life. Today’s voters in Nepal and elsewhere are not even consuming the actual meat-and-bones of mutton curry; they are swallowing the 15 second digital imitations of it.
+Welcome to the age of digital मासु भात.
+
+================================================================================
+
+TITLE: New vs New in Nepal
+URL: https://nepalitimes.com/news/new-vs-new-in-nepal
+SCRAPED_AT: 2026-02-03 16:45:36
+
+In December we headlined an analysis in this paper that the election was going to be a fight betweenOld and New. With just a month to go for polls, it is now looking more like New vs New.
+The symbolic Balendra Shah vs K P Oli struggle has now been replaced by a face-off between Shah and Gagan Thapa, the new leader of the Nepali Congress (NC).
+The Tarai with its vast vote bank has become the battleground for this fight with Shah contesting against Oli in Jhapa and Thapa standing in Sarlahi. And social media is the arena for this epic clash of personality cults.
+Which means that instead of finding solutions to problems like health, education, jobs, inflation and social welfare, it is all about optics and stunts. AI-generated and algorithm-driven memes are influencing people’s choices.
+“This is not democracy but a very morphed form of political consumerism where political men are selling their brand, and people are lapping that up,” says political scientist Sucheta Pyakuryal.
+“Democracy is a way of life, it is not one size fits all, it doesn’t bully opposing voices, it is civilised, personable, tolerant.”
+To be sure, Shah and Lamichhane claim to represent GenZ aspirations for cleaner and more efficient government, much like they did in 2022. But elections are expensive, and that is the root of corruption. Shah driving around Nepal in a flashy Defender SUV loaned by a noodle tycoon is proof to some that despite all the rhetoric of ‘new’ it is the same old crony-driven politics.
+Author Mohan Mainali says party cadre used to mobilise voluntarily during campaigns, but Nepal’s elections have long stopped being about issues and ideology,
+“But political parties lost their morality, and when their actions opposed their avowed principles, the spirit of elections was lost too,” Mainali says. “Cadre and crowds have to be rented, making elections more expensive, and it looks much worse this time around.”
+Parties both old and new have moved so far away from what they promise in their manifestos, that it makes little sense to have them. All this means that this election is not so much about what the new candidates can do, but a protest vote against the tried, tested and failed legacy parties.
+And that decision is made on the basis of ‘who’ rather than ‘what’. Who wins in Jhapa 5, for example, will determine the future course of Nepal. The winner there will eliminate one prime ministerial candidate, and then set up the possibility of a contest with Gagan Thapa.
+“The real question is, can the RSP and NC, which have already declared their prime ministerial candidates muster majorities in Parliament?” Mainali muses. “In all likelihood no. The proportional representation vote is very important so people are tempted to vote based on who will be the next prime minister. But that is not how our system is supposed to work.”
+Madhes Province has over 3.6 million voters, and more than half of Nepal’s population is in the Tarai. That can make or break the election for candidates. In the past parties have canvassed in the polls only to ignore the region once in power. And that goes for many Madhesi leaders themselves.
+It was only after the 2015 federal republican Constitution that Madhes saw some representation, but it has been mostly sidelined in the GenZ protests.
+In his analysis for the Annapurna Post this week, Birganj-based political commentator Chandrakishore writes that the Madhes should not just be a vote bank, but a political conscience for the nation.
+‘Federalism has not favoured the Madhes, but it is the duty of the state. The parties that made the Constitution should tell us why federalism was weakened. The RSP should answer why it ignored the provincial structure in the past. The Madhes only wanted identity, representation, rights, and good governance,’ he wrote.
+Indeed, it is ironic that the RSP that has been ambiguous on federalism, is now actively campaigning in the capital of federalism with Balendra Shah now capitalising on his plains ancestry — something he has not emphasised in the past.
+“On one hand you say you want to remove provinces because there are too many positions which have become extremely costly for the state but you are also assuring your aides that there are plenty of positions to be doled out in the current federal structure,” says Sucheta Pyakuryal.
+She adds: “You could forgo the ideology which we have done in Nepali politics for a long time now, you don’t even have to be a diehard socialist or liberal to enter the political arena but when even the lowest benchmarks such as basic decency and honesty are not met, how can you represent the people? We want representatives who look like us, sound like us, think like us, not brand names and saviours.”
+
+================================================================================
+
+TITLE: Cycling to combat cancer
+URL: https://nepalitimes.com/here-now/cycling-to-combat-cancer
+SCRAPED_AT: 2026-02-03 16:45:36
+
+Harka Lama felt as though his life was ending when he was diagnosed with bladder cancer in 2020. The treatment was a hard-won battle, with two surgeries and 27 rounds of chemotherapy before he went into remission in 2022.
+As harrowing as his journey was, he did not have to worry much about covering the cost of his treatment, thanks to friends and well-wishers, particularly those overseas, who extended financial support. Lama’s fight against cancer was less painful because of this support.
+However, throughout his grueling treatment, he could not help but think of those who might not have the support he got.
+“I had help from friends, but I saw many cancer patients who could not even afford to be admitted to hospital for treatment,” says Lama. “I had to do something to help.”
+An avid cyclist, Lama had met Bikash Parajuli, an orthopaedist at Dhulikhel Hospital, in 2017 when he participated in the Yak Attack high-altitude mountain bike race in which Parajuli was a medic. When Lama was diagnosed with cancer, Parajuli encouraged him to go for treatment at Dhulikhel.
+While brainstorming about ways to raise funds for patients in need, Lama was inspired by Yak Attack to raise money through cross country bicycling. He teamed up with Dhulikhel Hospital and the Cycle Culture Community (CCC), planning to cycle east to west along Nepal’s foothills to raise funds.
+Five years later this month, bicyclists began their fundraising tour from Panchthar’s Chiwabanjyang in eastern Nepal to Baitadi’s Jhulaghat in the west, cycling 1,800km across Nepal from 1-27 January.
+Lama and Parajuli, along with Kabita Chitrakar, Bhairaja Maharjan, and Keshav KC cycled the full route. Along the way, more than 50 people had joined with their bicycles for parts of the trail.
+Lead rider Kabita Chitrakar is currently being treated for breast cancer that was diagnosed four years ago after she had lost both her mother and sister to the disease.
+CYCLING, A SAVIOUR
+“It was doubly painful to be battling the disease by myself after losing them,” says Chitrakar who found out during a radiation therapy session that the cancer had spread to her lungs and the doctor gave her six months to live. “I fell into a depressive spiral. I could not eat or sleep.”
+Her friends and family encouraged her to take up cycling to keep her spirits up. Her nephew brought her a bicycle with a modified seat so that she could ride comfortably. In time, what had started as a hobby became a passion.
+“As I rode through mountains and forests, I began to enjoy cycling, and my heart began to feel lighter. I was no longer sad, cycling changed my whole perspective towards life,” she told us, back in Kathmandu. She has gone through eight rounds of chemotherapy and has heard from other women how much her spirit inspired them, too.
+“My family was my pillar through my treatment, encouraging me to fight this disease and live my life to the fullest,” she says. “I want to encourage other women to who are going through the same thing that I did.”
+As Lama and Chitrakar cycled up and down mountain trails, the team did not just raise funds, they also held awareness programs in 14 schools across 11 districts about cancers, mobilising local mother’s groups.
+“We encouraged young girls and women to be aware about the risks of breast and cervical cancer, and go for screening and mammography,” says gynecologist Suman Raj Tamrakar, a member of the cycling team. “We met with over 1,700 young girls and women during our journey.”
+The cycling team has raised Rs2.3 million, and it will be handed over to Dhulikhel Hospital, which has committed to matching the amount raised to cover the cost of treatment for patients in need.
+Says Lama: “I am beyond happy to have completed this journey. But even happier that we raised all that money for the cause.”
+
+================================================================================
+
+TITLE: Time, transience, transition
+URL: https://nepalitimes.com/review/time-transience-transition
+SCRAPED_AT: 2026-02-03 16:45:36
+
+We walk past familiar neighbourhoods and wonder how much it has changed. An ongoing exhibition at The Kalā Salon titled Changing Times by The Pagoda Group aims to do just that -- capture ever-changing society within a captivating display of colourful canvases.
+Brick-lined houses, local tea shops, ancient temples, quiet devotion are themes in Pradhumna Shrestha’s series Shangri-La, much of which is an imagined past filled with nostalgia of the place he grew up in. By keeping people out of the frame, he allows space for what he calls a divine aura to surface.
+“I was born and brought up here and my canvases echo the nostalgia of cities like Kathmandu, Bhaktapur, and Lalitpur which are dense with myth, folklore, religion, and an ever-present divinity. All of this is truly what is ours, and we must treasure it,” says Shrestha. “Whatever I truly felt in my heart, I translated it into my work.”
+The swirling clouds that drift across Shrestha’s canvases borrow from thangka and paubha traditions, lending the scenes a sense of mysticism and otherworldliness. Within this dreamscape are red circular forms which represent wheels of chariots.  The presence of divinity dominates from above, its presence asserted in soft blue brushstrokes below, as if the deity’s gaze itself has seeped into the land. Gods linger as guardians and temples hum with enigma in his paintings.
+In his much earlier work, Cultural Bond, a lakhe masked dancer bursts forward in vibrant red, dancing against a backdrop of molten gold clouds. The lakhe’s trance signifies protection and where it steps, the evil cannot follow. Hence, the skulls that surround but never fall beneath its feet but, one leg hangs suspended in midair, suggesting uncertainty, raising questions.
+Is this a symbol of culture and tradition, secure, or is it endangered by modernity? The work captures a society at a crossroads, honouring tradition while grappling with the risk of drifting away from it.
+In Panchatatva Mandala, Pasang Bikram Lama fuses two mandalas into a single visual meditation, suggesting unity where each colour carries symbolic weight: yellow evokes the soil of the earth, blue flows as water, red burns with fire, and black opens into the vastness of the spatial sky. Together, these elements form a quiet cosmology that speaks of creation and dissolution, of life folding endlessly into death and returning again. Says Lama, “Everyone has a mandala of their own being, and the elements represent their cycle of life.”
+Mala Shrestha’s works Water of the Divine Mother and The Spirit of Serenity unfold in a dreamy and delicate fusion of nature and religion, suggesting that divine forms are not separate from the natural world. Trees and branch-like motifs appear as origins of sacred sculptures and spiritual presences.
+Her goddesses, adorned in alluring ornaments, emerge from trunks and streams, painted in aqua green, pink pastels, and rustic browns, as if grown rather than created, affirming that the divine is inseparable from nature and present everywhere.
+Kishor Nakarmi’s Essence of Nepal, where Gautam Buddha appears embedded within leaves, brick walls, birds, and wilderness, dissolving boundaries between the sacred and the earthly. These canvases radiate calm and their subtlety is enriched by finely observed details.
+Similarly, Rudra Bahadur Pun captures the vitality of mask dances and ritual movements found in the monasteries of Mustang, weaving together tradition, landscape, and daily life.
+The essence of the exhibition comes together in Roshan Pradhan’s works. His paintings reflect a contemporary tension where technology collides with ancestral myth and the power of tradition. A fierce Garud rises within a landscape saturated by technological apparatuses, while at its feet a human form representing AI clings tightly, attempting to assert control.
+In another work, Bhairab confronts a human embodiment of AI in a theatrical standoff, with the deity ultimately prevailing, reaffirming endurance over technological dominance. The human figures in Pradhan’s paintings are drawn from life with his friends volunteering as models, photographed and later translated onto canvas.
+“Technology has taken over our lives. Many can probably not even imagine life without it now. But, culture, too, is integral to human existence. Our life would be much different without our culture; it is a part of us,” notes the artist.
+Rather than framing technology as purely antagonistic, Pradhan explores coexistence, and while acknowledging its destructive potential, he affirms his belief in the power of our myths and traditions.
+Pradhan adds, “These paintings are also an archive of its time. Viewers centuries from now may read these paintings as records of the age we inhabit. While technology is important, cultural continuity must walk alongside it. Festivals must still be celebrated, oral traditions must be sustained, and our roots must be remembered, especially by future generations.”
+Curator Sophia L Pande says the exhibition took more than a year to put together:
+“It responds to a shifting world, seeking to capture both transformation and the quiet fear of loss. Its themes move fluidly across environment, technology, artificial intelligence, and climate change, reflecting the diverse yet interconnected practices of the artists, providing a glimpse into the evolving landscape of contemporary Nepali art.”
+Changing Times
+The Kalā Salon
+Chhaya Centre, Thamel
+11AM-8PM
+
+================================================================================
+
+TITLE: Sky is the limit
+URL: https://nepalitimes.com/here-now/sky-is-the-limit
+SCRAPED_AT: 2026-02-03 16:45:37
+
+This is the 81st episode of Diaspora Diaries, a Nepali Times series in collaboration with Migration Lab providing a platform to share experiences of living, working and studying abroad.
+I went to Australia in 2008 because everyone was headed there. It was my first time leaving the country and my first job. My college helped me find work as a kitchen helper at a Brisbane restaurant.
+I did not know that being a kitchen helper meant washing dishes. I was young and did not know how to wash dishes or how to handle the steam, the hot water, and the busy kitchen. The utensils were thrown at the dishwashing station continuously, and water splashed on my face. My shoes and clothes were always wet.
+It was an on-call job. A couple of days into the job, I was asked to come in when I was at the movies. I refused. They fired me. That was that.
+I then worked on a farm, picking lemons and oranges. The lemon work was particularly hard because I would get cuts all over my hands. This hustle was not for me.
+Within a year in Australia, I decided to return to Nepal because the foreign life did not suit me. After spending eight months in Nepal, reality sank in. Nepal was not all that great either.
+I went back to Australia. On the plane, I befriended a Nepali woman who was homesick and a first time traveler. At the immigration in Australia, the officer noticed my long absence and started interrogating me. He noticed the Nepali woman waiting for me and asked who she was. Without thinking I lied that she was my girlfriend. That seemed to do the trick because he did not want us to be separated. He stamped my passport. She went her way. I went mine.
+In Sydney, I again found a dishwashing job at a fine dining restaurant. A Sri Lankan colleague helped me learn the job. The pace at which I had to do the dishes was insane but I got the hang of it in two weeks.
+I always dreamt of one day wearing the chef’s white coat. It commanded respect, I could tell. In addition to becoming good at my job washing dishes, I also had good language and networking skills so I built good relationships with colleagues.
+There was a need for a pizza chef at the restaurant. It was expensive to hire someone new, and they asked me if I was up for the job. I said yes even though I knew nothing about making pizzas. My Italian colleagues coached me and before I knew it, I became better than others at the job.
+Soon, I realised that I did not just want to make pizzas. Whatever I wanted to learn, I just asked seniors to take me under their wings and I would help without pay. They would agree but still pay me. It wasn’t a strategy per se, I genuinely wanted to learn.
+At some point, a Japanese sous chef in my restaurant and I had coincidentally applied to the same restaurant, and there, under him, I got to learn even more. Working with a Japanese chef is really difficult, but you learn a lot. He would sometimes even hold my hand with tongs dipped in hot water when I screwed something up.
+I worked in a few restaurants after this and was earning well. When one of my colleagues, a dishwasher, was let go unfairly, I decided to leave because I did not want to be a quiet bystander to this act. I returned to Nepal immediately after this.
+I started a restaurant called Ghumti, but it was struggling. The location of the restaurants was not good and it failed. I bought another restaurant in Darbar Marg. I was managing two restaurants when Covid hit. The rent kept piling up, and there was no revenue. I took a huge loss.
+I gave them up and returned to Chitwan and started making migration plans. I came across a job vacancy for Alba in Qatar by the famous Enrico Crippa. I still remember the heat when I got out of the airport in Doha, it was like entering an oven. Thankfully, I had a Nepali roommate who showed me around and helped me adjust.
+The hotel was still under construction, but training had started. We worked really hard for the opening and things went well. In 2023, we even won the Best MENA Restaurant award. But at some point in 2024, the international Crippa chain decided to leave.
+Some colleagues including the head chef left and I suddenly was put in charge. I had some head chef experience from Australia and had previous experience working in high pressure environments, so I stepped up. We had to start from scratch again, this time as Alba in Raffles, Doha.
+The name of our restaurant comes from the Alba white truffle, which is the best available and is expensive, selling at around 40,000 QAR per kg. We had heard the official announcement that the Michelin was coming to Qatar, and we worked even harder.
+Michelin inspections are strict, highly secretive and you have no idea you are being investigated. Even then, we were up for the game. We were ‘selected’ which meant we had potential.
+I went to the award ceremony with low expectations. But because they announce the name alphabetically, Alba came first. I was very happy and felt validated. Being recognised as a Michelin one star restaurant is a huge achievement for us.
+My MD reminded me of a promise I had made of getting a Michelin tattoo if we got the award. I guess I will get it done when I come to Nepal next. My plan is to get a tattoo that captures my journey right from the dishwashing days.
+I have cooked for Obama, Beckham, Kaka, Trump, 50 Cent, Lindsay Lohan, you name it, because our restaurant is visited by high profile guests. At first, I used to feel the pressure. Now I view all guests as the same. The food you make is the same no matter who is eating it.
+I love the work. In fact, it does not feel like work. The rush in the kitchen, the atmosphere, the heat, the scent, I live for it. When I am not working, I get bored. It is like an addiction without which I get withdrawals. I want to contribute in introducing Nepali cuisine and ingredients in the worldstage.
+Nepalis overseas have a lot of potential in the hospitality sector. But my advice to youth is to focus on building a strong base and invest in learning. It is increasingly common for Nepalis to job hop for a salary jump. While other skills like language are also important, it is the hard skills that we really need to focus on. In our field of work, it is the plate that needs to speak.
+
+================================================================================
+
+TITLE: Nepal’s slow grammar of democracy
+URL: https://nepalitimes.com/review/nepal-s-slow-grammar-of-democracy
+SCRAPED_AT: 2026-02-03 16:45:37
+
+The slow, arduous labour of democracy rarely announces itself with the fanfare of constitutional moments.  It proceeds instead through committee rooms, ward meetings, half-attended assemblies, the awkward choreography of speech and silence, and the everyday compromises between aspiration and constraint.
+The book Nepal’s Federalism and the Pursuit of Deliberative Democracy attends precisely to this unglamorous terrain. In it, Vishnu Kumari Tandon does not ask whether democracy is desirable — an already settled question — but whether it can be made to think, to listen, and to endure under conditions of inequality, historical fracture, and institutional novelty.
+Her wager is modest yet demanding: that federalism, when tethered to participatory planning and deliberative fors, might recalibrate the relationship between state and citizen without promising redemption.
+Tandon’s Nepal is neither a site of democratic salvation nor a study in failure. It is a space of trial, where ideas migrate from constitutional text to municipal practice, altered by context, power, and expectation. Democracy here appears not as an ideal form but as a situated practice -- procedural, contested, and unfinished.
+The book’s quiet achievement lies in redirecting debates on deliberative democracy away from abstract normativity and toward the ethical friction of lived institutions.
+Federalism arrives in Nepal not as a technocratic reform but as a historical concession, wrested from conflict, exclusion, and prolonged political unrest. Tandon, who is a governance consultant at the World Bank, situates the 2015 Constitution within this unsettled genealogy, treating federalism less as an administrative innovation than as a moral response to longstanding claims of marginalisation.
+The constitutional recognition of local autonomy is thus freighted with ethical expectation. Yet the book refuses to equate decentralisation with empowerment. Federalism, Tandon insists, redistributes power without dissolving hierarchy.
+Domination may simply reappear closer to home. The central question, therefore, is not whether local governments exist, but how they govern: whether institutionalised participation genuinely alters the terms on which citizens speak, decide, and contest public priorities.
+Federalism emerges not as a stable structure but as a field of tension—between autonomy and dependence, inclusion and capture, aspiration and capacity. It is within this unstable terrain that the democratic experiment unfolds.
+UNEQUAL SKIES
+Participation, one of democracy’s most invoked terms, often risks conceptual exhaustion. Tandon restores its weight by treating participation as labour rather than ritual. Drawing on fieldwork in Buddhabhumi and Dhanushadham municipalities, she reconstructs the choreography of local planning: assemblies, committees, and councils through which proposals circulate, stall, or vanish.
+Participation here is unevenly distributed. It is shaped by gendered expectations, caste hierarchies, economic precarity, and anticipations of return. Attendance becomes a calculation rather than a civic reflex. This analytical attention to motivation marks one of the book’s strengths.
+Citizens participate not out of abstract virtue but through pragmatic reasoning, moral obligation, and strategic interest. Participation thus appears neither ennobling nor cynical, but politically intelligible.
+If participation concerns presence, deliberation concerns voice — and, crucially, whose voice matters. Tandon’s engagement with deliberative democratic theory is respectful yet revisionist. Habermasian ideals of reasoned consensus are treated as aspirational rather than portable, strained by structural inequality.
+In municipal assemblies, deliberation is patterned by authority: who speaks first, who commands attention, whose claims are legitimised. Marginalised citizens may be present without influence, audible without consequence. Deliberation risks becoming procedural affirmation rather than substantive redistribution of voice.
+Yet Tandon does not abandon deliberation as a democratic practice. Instead, she broadens its normative horizon. Drawing on second-generation deliberative theory, she legitimises emotion, self-interest, and strategic speech as components of democratic reasoning. Deliberation becomes a contested exchange rather than a purified rationality. The common good, if it appears, emerges provisionally: negotiated rather than presumed.
+One of the book’s most original contributions lies in its treatment of fiscal decentralisation. Money is not merely a resource but a language through which priorities are articulated and participation structured. The devolution of budgetary authority transforms deliberation into distributive politics.
+Citizens attend assemblies not simply to speak but to secure roads, water systems, clinics, schools. Voice is tethered to material expectation. This proximity intensifies engagement while sharpening conflict. Fiscal autonomy thus amplifies the stakes of deliberation without guaranteeing its equity.
+Local representatives emerge as paradoxical figures: empowered yet constrained, accountable yet insulated. Tandon resists binary judgments, showing instead how fiscal decentralisation deepens democratic possibility while exposing institutional fragility.
+Threaded through the book is a sustained interrogation of the ‘common good’. Revered in theory and suspect in practice, the concept is neither discarded nor sanctified. In unequal societies, appeals to the common good can obscure asymmetries of sacrifice.
+Empirically, deliberation proceeds through articulated self-interests: neighbourhood demands, caste claims, gendered priorities. Far from undermining democracy, these claims animate it. Self-interest becomes deliberation’s motor rather than its negation.
+The book thus advances a quiet ethical argument: democracy does not require the transcendence of interest, but its articulation under conditions of mutual visibility. The common good, if it exists, is emergent, fragile, and revisable.
+Institutions, for Tandon, are moral technologies. Laws mandate participation, but they cannot generate trust, courage, or equality. Procedural compliance may coexist with substantive exclusion. Yet repetition matters. Even imperfect fora can cultivate habits of speaking and being heard.
+Deliberative democracy, the book suggests, is not an event but a discipline, learned slowly, unevenly, and reversibly. Federalism is less a solution than a condition: one that opens space for democratic learning without securing its outcome.
+Firmly grounded in Nepal’s political history, the book resists parochialism. Nepal functions as a mirror, reflecting broader dilemmas of democratic deepening across unequal societies. Comparative resonances with Brazil, India, and donor-driven governance reforms are handled without formula or prescription. Nepal is neither an exemplar nor an exception. It is a site where democracy reveals its ordinary difficulties.
+The prose mirrors the argument: careful, analytic, resistant to grand claims. What lingers is not a verdict but a sensibility: an attentiveness to democracy’s tempo. Deliberative democracy appears less as consensus achieved than as disagreement sustained without rupture.
+In an age of democratic impatience, Tandon offers a quieter ethic. Democracy must be allowed to think slowly, to falter, and to learn. This book stands as a thoughtful companion to that discipline, reminding us that democratic transformation often occurs far from the centre, in places where speaking itself remains an achievement.
+Aftab Husain is a Pakistan-born poet and literary and cultural critic. He teaches South Asian literature and culture at the University of Vienna.
+
+================================================================================
+
+TITLE: Hotter Himalaya melts glaciers
+URL: https://nepalitimes.com/multimedia/hotter-himalaya-melts-glaciers
+SCRAPED_AT: 2026-02-03 16:45:37
+
+The pale green ice on the top of the lake gleams in the pale January sunlight. The dark waters beneath are visible through the translucent frozen surface.
+This is Thulagi Glacial Lake at the foot of Mt Manaslu in central Nepal, classified as one of themost dangerous lakesto appear in the Himalaya due to climate heating.
+The place is breathtaking not just because of its 4,050m altitude, but the scenery all around. The beauty belies the threat this expanding lake poses downstream along the Marsyangdi Valley.
+The lake lies at the terminus of the 4.5km long Thulagi Glacier. The local Gurung inhabitants call it Dona Tal. They say it started appearing in the 1960s. Local guide Chandra Bahadur Gurung, 47, has been ferrying trekkers to the spot for about 20 years.
+“Dona used to be small, but it has now grown bigger,” he says, gesturing to how the glacier has receded and shrunk. Trekkers used to be able to go to the other side, but now the glacier is riddled with ponds and boulders falling off the moraine that make it dangerous.
+Gurung adds rather matter-of-factly: “The lake will burst sooner or later.”
+Kathmandu-based International Centre for Integrated Mountain Development (ICIMOD) has been studying Thulagi for the past two decades. Topographic maps from the 1960s and early satellite images show the lake being much smaller.
+When theMarsyangdi Hydropower Projectproject was being built in 1994, the German Institute of Geology and Natural Resources with the Department of Hydrology and Meteorology measured the lake to be already 2km in length. More recent surveys show the lake has increased its size since then to more than 1 sq km.
+The lake is among 47dangerous glacial lakes in Nepal and Tibetidentified by ICIMOD in 2020 due to its size, the risk of landslides and avalanches, and the gradual collapse of the lake’s ice-core moraine dam.
+In 2018 a team of glaciologists led by Umesh K Haritasyapublished a journal articleabout the evolution of three glacial lakes including Thulagi, Lower Barun, and Imja. Even back in 1976, Thulagi was twice the size ofImja glacial lakein the Khumbu and six times the size of the Lower Barun. The team measured the lake’s depth at 79m, and calculated that it held 36.1 million m3 of water.
+Since then, Thulagi has been growing at a slower rate than the other two lakes because it is shielded by shadows of mountains. There is also not as much glacial calving in the narrow valley.
+Nonetheless, scientists and experts have long warned that a Glacial Lake Outburst Flood (GLOF) from Thulagi poses a big risk to four hydropower projects on the Marsyangdi and settlements like Besisahar and Dumre (map).
+The lake feeds into Dona Khola, a tributary of the Marsyangdi where the 49.9MW Dona Khola hydropower project is being built at a cost of Rs10 billion. Another 42MW Super Dona Khola project is planned on the river.
+“One of the trigger points that could lead to a glacial lake outburst could be the steep lateral moraine, which might be weakened by rapidly melting permafrost,” says Scott Watson, a University of Leeds researcher who was part of the team that conducted the 2018 study.
+Locals are already witnessing what Watson describes. They say that it was easy to reach Thulagi’s headwaters even until a few years ago, but that is now dangerous because of ice and rockfalls.
+GLOF WARNING
+Glaciologist Rijan Bhakta Kayastha has been studying Thulagi since 1994, and was part of a team that discovered that the lake’s terminal moraine was made up of rocky soil on top and ice at its core.
+In 2020, Kayastha's team published a study that modelled the route of a possible GLOF. They found that if the lake burst, it would take 2.5 hours to reach Dharapani, and 4 hours to reach Bahundanda 39km downstream.
+The surge would be 13.7m high at Dharapani and 15m by the time it reached Taal, the village most at risk because it is situated only a few metres above the Marsyangdi.
+‘Considering the size of the Thulagi glacial lake and its dam, it seems unlikely that a rock fall or avalanche would cause the lake to breach the moraine dam,” concluded the study. “But an earthquake or climate change would require a separate study. At present, there is no immediate or imminent threat of this glacier bursting.”
+MEMORIES OF 2021
+Across Manang valley, residents are haunted by the memories of the2021 flood on the Marsyangdithat swept away parts of Chame, Dharapani, Naso, and Taal villages.
+Kamarkali Gurung, grew up on the banks of the Marsyangdi in Dharapani, and had never imagined that the tranquil river she knew could become such a monster. She had saved up to build her own three-story property with 17 rooms.
+Her family was away that June evening when the flood swept away her hotel. “Not even a spoon remained, everything was gone,” says Kamarkali. “Losing the hotel hurt like losing a loved one. The Marsyangdi flows through my house now, I can never go back.”
+Surendra Gurung, also a hotelier, was in Dharapani the night of the flood, and can still remember the fear as the river roared towards the village. “I did not know if I would live or die,” he says.
+Sirantal village was merely 10m above the Marsyangdi, and was completely destroyed by the flood. Thirty-two people were rescued by army helicopters, and most of the families have now relocated to Taal.
+One of them is Singha Bahadur Gurung who also ran a lodge for 20 years. “We did not have to buy anything except rice, the soil in Sirantal was so fertile,” he remembers.
+Marsyangdi now flows through where Singha Gurung’s village used to be. “Ever since the flood, I am terrified every time it rains from June to August,” he says.
+The 2021 flood was during the monsoon, and was caused by unusually heavy rainfall in the catchment. A GLOF on the Marsyangdi would be much more destructive.
+Roshni Ghale, 46, runs a hotel in Taal, and escaped with her family to a nearby cave as the flood engulfed nearby homes.
+“We spent the next six months after the flood rebuilding our lives, going to bed hungry many a night,” she recalls. In the four years since, tourism has picked up again, but thecommunity is still traumatised.
+In the wake of the floods, the government had begun talks to rehabilitate and repatriate the community, but until now, they have beenempty promises. In any case, the people here, most of them experienced hoteliers whose livelihood depends on tourism, are unwilling to uproot their lives and start over elsewhere.
+DISASTER PREPAREDNESS
+Even though studies have assessed the risk of GLOFs in Manang and across Nepal, and warned about the damage that such floods could cause, it took until 2021 for early warning systems to be installed on the banks of the Marsyangdi and in the town of Taal.
+But beyond that, there has been little preparedness. Early warning systems and disaster preparedness are necessary not just along the Marsyangdi but also at and around Thulagi itself, say experts.
+Locals here are becoming increasingly aware of the risk posed by the expanding lake up the valley, but are reluctant to leave homes and communities that they have lived in for generations. The hydropower projects on the Dona Khola promises jobs, and the local government is upgrading the hiking trail to Thulagi Lake which has become a tourist attraction.
+“Manang now getstoo little snow and too much rain, and the Marsyangdi charts its own course,” says Min Rashi Gurung, chair of Ward-1 of Naso rural municipality, where Thulagi is located.
+But help may be on the way.Last year, the Green Climate Fund (GCF) approved a $36.1 million grant to help Nepal reduce risk of GLOFs in Thulagi and four other glacial lakes. The project is managed by the government and the United Nations Development Programme (UNDP).
+The project is set to begin next fiscal year, and will reduce the water level in the four glacial lakes including Thulagi, similar to what was done in Imja and Tso Rolpa, says Dinkar Kayastha at the Department of Hydrology and Meteorology.
+Centre for Investigative Journalism - Nepal
+
+================================================================================
+
+TITLE: How much ice must melt before we act?
+URL: https://nepalitimes.com/news/how-much-ice-must-melt-before-we-act
+SCRAPED_AT: 2026-02-03 16:45:38
+
+The Himalaya is melting twice as fast as the global average, and this is accelerated by air pollution. Called black carbon, suspended particles emitted by industries, vehicle exhaust, or forest fires accelerate glacial retreat in High Asia. Dark matter makes the ice melt faster (as seen in Kapuche Lake in Kaski, pictured above).
+The snowline is already retreating up the mountains due to winter drought and global warming, and this process is quickened by black carbon and reduced snowfall.
+The Cryosphere Report 2025 by the International Cryosphere Climate Initiative (ICCI) underscores these alarming trends. Between 2000 and 2023, mountain glaciers lost an average of 273 gigatons of ice per year. Even the higher central and eastern regions of High Mountain Asia are projected to lose up to 60% of existing ice under a 1.5°C warming scenario and only 15% may remain if it touches 3°C.
+The Hindu Kush and Karakoram were relatively stable in recent decades, but may lose 40% of their ice under a 2°C future but only 15% under a 1.5°C pathway.
+These losses are not merely physical or environmental. They translate into long-term water, food, economic, and political insecurity for millions. According to the report, such cryosphere-driven impacts should be considered permanent on human time scales.
+“Frozen systems are highly sensitive to seasonal changes, and their degradation can dramatically increase hazards such as rockfalls and landslides, threatening communities, infrastructure,” Hugues Lantuit, Researcher at the Alfred Wegener Institute, told Nepali Times in Belém. “This is why we need collaboration between researchers, local governments, and communities that translate scientific knowledge into practical adaptation strategies.”
+At COP30 in Belém, global climate negotiations faced widespread criticism for sidelining key science. Major emitter countries were held unaccountable, and progress on phasing out fossil fuels was delayed. Only 88 countries have voluntarily supported a roadmap to phase out fossil fuels. While the biggest emitters continue to delay commitments, countries in the Global South bear the brunt of climate impact.
+Since science was not sufficiently prioritised, important topics like the cryosphere received limited attention. Most cryosphere related events at COP30 were organised at a pavilion jointly hosted by ICCI and Iceland, but attendance was low, reflecting how glacier and permafrost loss remain niche topics within broader climate negotiations.
+Nepal participated in the High-Level Meeting on Global Impacts of Cryosphere Loss and Paths of Return from Overshoot, organised by Iceland/Ambition on Melting Ice (AMI) high-level group and Tajikistan. Pakistan’s Secretary of Climate Change Aisha Humera, noted that glaciers in the Hindu Kush and Karakoram region are melting rapidly, impacting livelihoods and requiring massive adaptation efforts.
+AKM Sohel of the Bangladesh Ministry of Finance drew attention to his country being at risk from record-breaking cyclones, storms, and long-term coastal flooding.
+“Achieving the 1.5°C target is essential, and climate finance is necessary to implement adaptation measures nationwide,” Sohel said.
+The latest cryosphere assessments further underline the urgency of immediate and deep reductions in greenhouse gas emissions globally. Reports recommend aiming for global temperature targets closer to 1°C to preserve as much of the cryosphere as possible. This requires more ambitious climate action, combined monitoring of cryosphere changes, adapting to impact, and mitigating future damage.
+The cryosphere is at a tipping point, and its loss has immediate consequences for water security, livelihoods, infrastructure, and climate justice. Across High Asia, melting glaciers and thawing permafrost threaten communities and those living downstream.With support from Earth Journalism Network.
+
+================================================================================
+
+TITLE: The Himalaya is not fragile
+URL: https://nepalitimes.com/opinion/guest-editorial/the-himalaya-is-not-fragile
+SCRAPED_AT: 2026-02-03 16:45:38
+
+International Mountain Day on 11 December should inspire celebration, not cynicism. It follows  a small but rare diplomatic win: the agreement at COP30 in Belém to hold a dedicated global dialogue on mountains in 2026, and to include mountain-specific indicators in the new climate adaptation framework.
+A welcome shift, certainly. But the old narrative lingers — mountains are fragile, disaster-prone, eternally vulnerable. But the uncomfortable truth is that safe and environment-friendly development in the mountains is simply too expensive than anyone wants to admit.
+To build a kilometre of two-lane highway in the Tarai costs Rs200 million. That same kilometre on a Himalayan slope with retaining walls, drainage, bioengineering, and landslide protection costs more than Rs1 billion. Add tunnels, viaducts or highways designed for minimum 80km/h speeds and that figure can easily triple.
+This pattern repeats across all sectors. A 50MW run-of-river hydropower plant that costs $80 million in low-ling valleys costs four times more in the mountains. The headrace tunnels have to be longer, desanding basins must trap the silt, the access roads cost more than the entire project. And there is no way to prevent the scheme from being washed away by a glacial collapse flood.
+Nepal's annual road budget is only Rs150 billion. It is scattered thinly across 753 municipalities, most of them perched on steep, unstable slopes. When resources are inadequate and political cycles are short, the incentives for corruption are predictable  — shaving a mountain flank at 70 degrees instead of 45, taking a shortcut on drainage canals, skimping on asphalt thickness, or skipping the Gabion.
+In high Nepal, the bulldozer is the engineer. We hang on the prayer that the monsoon will be merciful. July arrives, and reality returns. Mountains fall on roads, flash floods wash away swathes of expensive highways.
+The entrance to the Siddhababa Tunnel in Palpa collapses yet again. The Nagdhunga Tunnel faces another landslide delay. The Melamchi headworks go under — again. Each failure costs more to repair than proper engineering would have cost when that infrastructure was built.
+We are not just paying once. We the taxpayers are signing up for a subscription to disaster. The real fragility of Nepal’s mountains is of governance, not geology.
+This is what the international climate conversation habitually misses. Mountain communities are repeatedly told to ‘respect nature’ and avoid linear infrastructure, often by the same countries proudly announcing new expressways and airports in their own countries.
+Mountain people are not anti-development. They want what everyone else wants: electricity that does not flicker, roads that survive the monsoon, schools their children can reach in winter. What they lack is not aspiration, it is the budget required to build things safely that is not stolen by politicians and their crony contractors.
+If the world truly wants to protect the Himalaya, Andes or Alps, and the billions who rely on them for water, the answer is not more romantic slogans about fragility of the mountains. It is concessional, patient financing that narrows the gap between cheap and dangerous versus expensive and resilient. And it is transparent government that spends that money wisely.
+This means money for tunnels instead of unstable surface cuts. Money for bioengineered slopes instead of naked bulldozer scars. Money for hydropower built for 1-in-100-year floods, not 1-in-25-year budgets.
+This is not charity. Mountain infrastructure safeguards global water, carbon, energy and biodiversity systems. It is a global public good, and should be financed as such.
+In Syangja, small investments under the Climate Adaptive Equitable Water Management Practices have restored nine community ponds, protected recharge zones and increased dry-season spring flow by about a third. All of this for less than the cost of repairing a single kilometre of poorly built hillside road after the next landslide.
+Our experience from the Subnational Governance Programme (SNGP) in some districts of mountains and plains show that when municipalities receive practical guidance backed by scientific research, they can scale these solutions with modest, targeted budgets. Local governments are not the problem — they are the missing link.
+The tragedy is not technical incapacity; it is chronic under-financing of the most cost-intensive terrain on earth. Lets stop romanticising mountain poverty on 11 December, International Mountain Day. Let us retire the language of fragility that excuses inaction.
+Mountains are not pleading for sympathy. They are demanding fairness: that the true cost of safe development in the world’s steepest geographies be acknowledged and shared. Until that bill is paid, the monsoon will continue to do the accounting, one landslide, one road, one abandoned promise at a time.
+Ngamindra Dahal is a water and climate adaptation practitioner based at the Nepal Water Conservation Foundation, Kathmandu.
+
+================================================================================
+
+TITLE: Time, transience, transition
+URL: https://nepalitimes.com/review/time-transience-transition
+SCRAPED_AT: 2026-02-03 16:45:38
+
+We walk past familiar neighbourhoods and wonder how much it has changed. An ongoing exhibition at The Kalā Salon titled Changing Times by The Pagoda Group aims to do just that -- capture ever-changing society within a captivating display of colourful canvases.
+Brick-lined houses, local tea shops, ancient temples, quiet devotion are themes in Pradhumna Shrestha’s series Shangri-La, much of which is an imagined past filled with nostalgia of the place he grew up in. By keeping people out of the frame, he allows space for what he calls a divine aura to surface.
+“I was born and brought up here and my canvases echo the nostalgia of cities like Kathmandu, Bhaktapur, and Lalitpur which are dense with myth, folklore, religion, and an ever-present divinity. All of this is truly what is ours, and we must treasure it,” says Shrestha. “Whatever I truly felt in my heart, I translated it into my work.”
+The swirling clouds that drift across Shrestha’s canvases borrow from thangka and paubha traditions, lending the scenes a sense of mysticism and otherworldliness. Within this dreamscape are red circular forms which represent wheels of chariots.  The presence of divinity dominates from above, its presence asserted in soft blue brushstrokes below, as if the deity’s gaze itself has seeped into the land. Gods linger as guardians and temples hum with enigma in his paintings.
+In his much earlier work, Cultural Bond, a lakhe masked dancer bursts forward in vibrant red, dancing against a backdrop of molten gold clouds. The lakhe’s trance signifies protection and where it steps, the evil cannot follow. Hence, the skulls that surround but never fall beneath its feet but, one leg hangs suspended in midair, suggesting uncertainty, raising questions.
+Is this a symbol of culture and tradition, secure, or is it endangered by modernity? The work captures a society at a crossroads, honouring tradition while grappling with the risk of drifting away from it.
+In Panchatatva Mandala, Pasang Bikram Lama fuses two mandalas into a single visual meditation, suggesting unity where each colour carries symbolic weight: yellow evokes the soil of the earth, blue flows as water, red burns with fire, and black opens into the vastness of the spatial sky. Together, these elements form a quiet cosmology that speaks of creation and dissolution, of life folding endlessly into death and returning again. Says Lama, “Everyone has a mandala of their own being, and the elements represent their cycle of life.”
+Mala Shrestha’s works Water of the Divine Mother and The Spirit of Serenity unfold in a dreamy and delicate fusion of nature and religion, suggesting that divine forms are not separate from the natural world. Trees and branch-like motifs appear as origins of sacred sculptures and spiritual presences.
+Her goddesses, adorned in alluring ornaments, emerge from trunks and streams, painted in aqua green, pink pastels, and rustic browns, as if grown rather than created, affirming that the divine is inseparable from nature and present everywhere.
+Kishor Nakarmi’s Essence of Nepal, where Gautam Buddha appears embedded within leaves, brick walls, birds, and wilderness, dissolving boundaries between the sacred and the earthly. These canvases radiate calm and their subtlety is enriched by finely observed details.
+Similarly, Rudra Bahadur Pun captures the vitality of mask dances and ritual movements found in the monasteries of Mustang, weaving together tradition, landscape, and daily life.
+The essence of the exhibition comes together in Roshan Pradhan’s works. His paintings reflect a contemporary tension where technology collides with ancestral myth and the power of tradition. A fierce Garud rises within a landscape saturated by technological apparatuses, while at its feet a human form representing AI clings tightly, attempting to assert control.
+In another work, Bhairab confronts a human embodiment of AI in a theatrical standoff, with the deity ultimately prevailing, reaffirming endurance over technological dominance. The human figures in Pradhan’s paintings are drawn from life with his friends volunteering as models, photographed and later translated onto canvas.
+“Technology has taken over our lives. Many can probably not even imagine life without it now. But, culture, too, is integral to human existence. Our life would be much different without our culture; it is a part of us,” notes the artist.
+Rather than framing technology as purely antagonistic, Pradhan explores coexistence, and while acknowledging its destructive potential, he affirms his belief in the power of our myths and traditions.
+Pradhan adds, “These paintings are also an archive of its time. Viewers centuries from now may read these paintings as records of the age we inhabit. While technology is important, cultural continuity must walk alongside it. Festivals must still be celebrated, oral traditions must be sustained, and our roots must be remembered, especially by future generations.”
+Curator Sophia L Pande says the exhibition took more than a year to put together:
+“It responds to a shifting world, seeking to capture both transformation and the quiet fear of loss. Its themes move fluidly across environment, technology, artificial intelligence, and climate change, reflecting the diverse yet interconnected practices of the artists, providing a glimpse into the evolving landscape of contemporary Nepali art.”
+Changing Times
+The Kalā Salon
+Chhaya Centre, Thamel
+11AM-8PM
+
+================================================================================
+
+TITLE: Nepal’s slow grammar of democracy
+URL: https://nepalitimes.com/review/nepal-s-slow-grammar-of-democracy
+SCRAPED_AT: 2026-02-03 16:45:39
+
+The slow, arduous labour of democracy rarely announces itself with the fanfare of constitutional moments.  It proceeds instead through committee rooms, ward meetings, half-attended assemblies, the awkward choreography of speech and silence, and the everyday compromises between aspiration and constraint.
+The book Nepal’s Federalism and the Pursuit of Deliberative Democracy attends precisely to this unglamorous terrain. In it, Vishnu Kumari Tandon does not ask whether democracy is desirable — an already settled question — but whether it can be made to think, to listen, and to endure under conditions of inequality, historical fracture, and institutional novelty.
+Her wager is modest yet demanding: that federalism, when tethered to participatory planning and deliberative fors, might recalibrate the relationship between state and citizen without promising redemption.
+Tandon’s Nepal is neither a site of democratic salvation nor a study in failure. It is a space of trial, where ideas migrate from constitutional text to municipal practice, altered by context, power, and expectation. Democracy here appears not as an ideal form but as a situated practice -- procedural, contested, and unfinished.
+The book’s quiet achievement lies in redirecting debates on deliberative democracy away from abstract normativity and toward the ethical friction of lived institutions.
+Federalism arrives in Nepal not as a technocratic reform but as a historical concession, wrested from conflict, exclusion, and prolonged political unrest. Tandon, who is a governance consultant at the World Bank, situates the 2015 Constitution within this unsettled genealogy, treating federalism less as an administrative innovation than as a moral response to longstanding claims of marginalisation.
+The constitutional recognition of local autonomy is thus freighted with ethical expectation. Yet the book refuses to equate decentralisation with empowerment. Federalism, Tandon insists, redistributes power without dissolving hierarchy.
+Domination may simply reappear closer to home. The central question, therefore, is not whether local governments exist, but how they govern: whether institutionalised participation genuinely alters the terms on which citizens speak, decide, and contest public priorities.
+Federalism emerges not as a stable structure but as a field of tension—between autonomy and dependence, inclusion and capture, aspiration and capacity. It is within this unstable terrain that the democratic experiment unfolds.
+UNEQUAL SKIES
+Participation, one of democracy’s most invoked terms, often risks conceptual exhaustion. Tandon restores its weight by treating participation as labour rather than ritual. Drawing on fieldwork in Buddhabhumi and Dhanushadham municipalities, she reconstructs the choreography of local planning: assemblies, committees, and councils through which proposals circulate, stall, or vanish.
+Participation here is unevenly distributed. It is shaped by gendered expectations, caste hierarchies, economic precarity, and anticipations of return. Attendance becomes a calculation rather than a civic reflex. This analytical attention to motivation marks one of the book’s strengths.
+Citizens participate not out of abstract virtue but through pragmatic reasoning, moral obligation, and strategic interest. Participation thus appears neither ennobling nor cynical, but politically intelligible.
+If participation concerns presence, deliberation concerns voice — and, crucially, whose voice matters. Tandon’s engagement with deliberative democratic theory is respectful yet revisionist. Habermasian ideals of reasoned consensus are treated as aspirational rather than portable, strained by structural inequality.
+In municipal assemblies, deliberation is patterned by authority: who speaks first, who commands attention, whose claims are legitimised. Marginalised citizens may be present without influence, audible without consequence. Deliberation risks becoming procedural affirmation rather than substantive redistribution of voice.
+Yet Tandon does not abandon deliberation as a democratic practice. Instead, she broadens its normative horizon. Drawing on second-generation deliberative theory, she legitimises emotion, self-interest, and strategic speech as components of democratic reasoning. Deliberation becomes a contested exchange rather than a purified rationality. The common good, if it appears, emerges provisionally: negotiated rather than presumed.
+One of the book’s most original contributions lies in its treatment of fiscal decentralisation. Money is not merely a resource but a language through which priorities are articulated and participation structured. The devolution of budgetary authority transforms deliberation into distributive politics.
+Citizens attend assemblies not simply to speak but to secure roads, water systems, clinics, schools. Voice is tethered to material expectation. This proximity intensifies engagement while sharpening conflict. Fiscal autonomy thus amplifies the stakes of deliberation without guaranteeing its equity.
+Local representatives emerge as paradoxical figures: empowered yet constrained, accountable yet insulated. Tandon resists binary judgments, showing instead how fiscal decentralisation deepens democratic possibility while exposing institutional fragility.
+Threaded through the book is a sustained interrogation of the ‘common good’. Revered in theory and suspect in practice, the concept is neither discarded nor sanctified. In unequal societies, appeals to the common good can obscure asymmetries of sacrifice.
+Empirically, deliberation proceeds through articulated self-interests: neighbourhood demands, caste claims, gendered priorities. Far from undermining democracy, these claims animate it. Self-interest becomes deliberation’s motor rather than its negation.
+The book thus advances a quiet ethical argument: democracy does not require the transcendence of interest, but its articulation under conditions of mutual visibility. The common good, if it exists, is emergent, fragile, and revisable.
+Institutions, for Tandon, are moral technologies. Laws mandate participation, but they cannot generate trust, courage, or equality. Procedural compliance may coexist with substantive exclusion. Yet repetition matters. Even imperfect fora can cultivate habits of speaking and being heard.
+Deliberative democracy, the book suggests, is not an event but a discipline, learned slowly, unevenly, and reversibly. Federalism is less a solution than a condition: one that opens space for democratic learning without securing its outcome.
+Firmly grounded in Nepal’s political history, the book resists parochialism. Nepal functions as a mirror, reflecting broader dilemmas of democratic deepening across unequal societies. Comparative resonances with Brazil, India, and donor-driven governance reforms are handled without formula or prescription. Nepal is neither an exemplar nor an exception. It is a site where democracy reveals its ordinary difficulties.
+The prose mirrors the argument: careful, analytic, resistant to grand claims. What lingers is not a verdict but a sensibility: an attentiveness to democracy’s tempo. Deliberative democracy appears less as consensus achieved than as disagreement sustained without rupture.
+In an age of democratic impatience, Tandon offers a quieter ethic. Democracy must be allowed to think slowly, to falter, and to learn. This book stands as a thoughtful companion to that discipline, reminding us that democratic transformation often occurs far from the centre, in places where speaking itself remains an achievement.
+Aftab Husain is a Pakistan-born poet and literary and cultural critic. He teaches South Asian literature and culture at the University of Vienna.
+
+================================================================================
+
+TITLE: Turning trash into sculptures
+URL: https://nepalitimes.com/review/turning-trash-into-sculptures
+SCRAPED_AT: 2026-02-03 16:45:39
+
+A mighty metal bird, ‘Heron on Hunt’ spreads its wings and unhinges its mouth hungrily. It looks down at ‘The Defending Crab,’ which has windshield wipers for legs and opens its pincers defiantly at the heron, daring it to attack.
+The crab shell is made of a ceiling fan, the blades of which have been cut up to form the bird’s wings.
+“The story is that you are what you eat,” says artistSaurab Koirala, whose solo exhibition ‘Metamorphosis’ atTaragaon Nexthas sculptures made of material retrieved from garbage warehouses.
+Koirala was in the studio when protestors ransacked the adjacent Hyatt Hotel on 9 September. The windows of the iconic museum designed byarchitect Carl Pruschain the 1960s were all shattered, but the studio survived. He used the broken glass to make fins for his fish sculptures and wings for insects.
+Metamorphosis is a reference to the transformation of trash into art, but it is also fitting because many of the repurposed items are of insects: a firefly, a dung beetle, a spider, a dragonfly, a queen ant.
+The most striking are the pair of praying mantises, the smaller one is black, made of windshield wipers, and the larger grey one is made of a motorcycle silencer, bicycle parts, and a fluorescent tube holder.
+About the unrealistic size difference, Koirala notes that each piece is made of a component that defines its size. For the larger grey mantis, the defining piece is the silencer that makes up its torso.
+“The mantises are mating,” Koirala explains. “The female mantis will cannibalise the male afterwards, and the dragonfly witnesses the whole scene.”
+It is possible to look at each installation and immediately recognise what it is meant to be, but on looking closer we see what the parts are made of, and how. The exhibition is from Koirala’s Taragaon Next residency program sponsored by the Saraf Foundation.
+Koirala thinks of himself as primarily a painter and a caricature artist, and not a sculptor. His mother was a teacher, and would make miniature animals, gods, houses for her students.
+“Seeing how happy she was doing that made me want to do it too, although she did not want me to be an artist,” Koirala recalls. Some of his mother’s creations are also on display at the exhibition.
+Koirala got more experience working with 3D models digitally in his work at Incessant Rain animation studio, especially animals. This seems to have given him strong visualisation skills that he has put to use in the art pieces, using minimal bending and cutting.
+Koirala participated in the WastArt Competition in 2018, where his Danphe sculpture made from colourful coke and soda cans was so striking that it became a part of the permanent collection at the Sagarmatha Next Art Gallery in Syangboche. Koirala worked in the studio in Khumbu, fashioning yaks and bees out of trekking trash.
+“My back hurts,” he grimaces as he opens the doors to the studio, an unassuming shed a short walk from the exhibition which is littered with metal spare parts for future art. He has gone through three whole bicycles with a power saw.
+Koirala seems to want to alter the scrap as little as possible, and it is uncanny how well some of it fits the pieces. The aerodynamic curved fuel tank of a Bajaj Avenger motorcycle becomes the abdomen of a gigantic queen ant. A mosquito repellent becomes the green body of a spider. A stapler and a coconut turn into a snail. The steel legs of a rolling office chair curve exactly into the legs and paws of a fox in motion.
+“I did not want the animals to be in static poses. I wanted to capture dynamic movement,” says Koirala. Fittingly, most of the parts he has chosen have come from vehicles: bicycles, motorcycles, scooters, car horns, air filters.
+While Koirala’s work in his Sagarmatha Next residency was about waste encroaching into nature in the mountains, his work in Metamorphosis is a nostalgic memory of a happy childhood in Biratnagar.
+‘There used to be abundant dragonflies in my hometown,’ writes Koirala in his description. “As kids, we would catch them and tie threads to their tails and fly them like kites.”
+The message about the degradation of nature is more valid than ever. The world is seeing the mass extinction of insects, and uncontrolled urbanisation of polluted Kathmandu Valley means only ants and some spiders survive.
+Artist in Studio #9:Metamorphosis
+Taragaon Next
+Till 30 January
+10AM-5:30PM
+
+================================================================================
+
+TITLE: Turkish + Montenegro
+URL: https://nepalitimes.com/business/turkish-montenegro
+SCRAPED_AT: 2026-02-03 16:45:39
+
+Turkish Airlines has signed a codeshare partnership with Air Montenegro which will see the carrier on Air Montenegro-operated services between Istanbul to Tivat and Podgorica. The partnership also allows Air Montenegro to place its flight code on Turkish Airlines’ services to Dubai and Baku.
+Says Turkish Airlines CEO Bilal Ekşi, “Our cooperation with Air Montenegro will not only add new momentum to traffic between Türkiye and Montenegro, but also will generate synergy for tourism and trade.”
+
+================================================================================
+
+TITLE: Chaite paddy
+URL: https://nepalitimes.com/business/chaite-paddy
+SCRAPED_AT: 2026-02-03 16:45:40
+
+The Ministry of Agriculture has set aside Rs330 million to encourage spring paddy cultivation, trying to keep pace with demands and achieve self-sufficiency in the staple grain. The money will mainly go towards building irrigation infrastructure in the Tarai.
+
+================================================================================
+
+TITLE: Aussie Embassy Open
+URL: https://nepalitimes.com/business/aussie-embassy-open
+SCRAPED_AT: 2026-02-03 16:45:40
+
+UNICEF came first, China second and Nepali Times third in a tennis tournament at the Australian Embassy in Kathmandu on 25 January. Twelve teams participated, including the Australian, Indian, American, British and Bangladeshi embassy, CIJ Nepal, Peace Corps and Glocal.
+
+================================================================================
+
