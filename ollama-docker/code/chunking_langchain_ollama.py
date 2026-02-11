@@ -1,14 +1,13 @@
-
 import chromadb
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from ollama import Client
 
-# 1. Setup ChromaDB
+# 1. Setup ChromaDB + Ollama
 client = chromadb.Client()
-collection = client.get_or_create_collection(name="chunking_demo")
-ollama_client = Client(host="http://localhost:11434")
+remote_client = Client(host="http://localhost:11434")
+collection = client.get_or_create_collection(name="chunking_langchain_demo")
 
-# 2. Fairly big text as string
+# 2. Raw text
 raw_text = """
 Ramesh is a software engineer from Nepal who currently earns around $600 monthly working on AI projects.
 
@@ -27,13 +26,11 @@ In his free time, Ramesh likes to read books about history and science.
 He dreams of building a tech startup that will create jobs for young people in his country.
 """
 # 3. Split text into chunks using LangChain splitter
-
-
-# Use LangChain's splitter with custom separator '\n' for paragraph splitting
+# This mirrors the manual chunking demo but uses RecursiveCharacterTextSplitter.
 splitter = RecursiveCharacterTextSplitter(
-    chunk_size=300,
-    chunk_overlap=0,
-    separators=['\n']
+    chunk_size=120,
+    chunk_overlap=20,
+    separators=["\n\n", "\n", " ", ""],
 )
 
 chunks = [c.strip() for c in splitter.split_text(raw_text) if c.strip()]
@@ -43,19 +40,36 @@ for idx, c in enumerate(chunks):
     print(f"Chunk {idx}: '{c}'\n")
 
 # 4. Embed and add to DB using Ollama nomic-embed-text
+print("Embedding chunks...")
 for i, text_chunk in enumerate(chunks):
-    response = ollama_client.embed(model="nomic-embed-text", input=f"search_document: {text_chunk}")
-    collection.add(
+    response = remote_client.embed(model="nomic-embed-text", input=f"search_document: {text_chunk}")
+    collection.upsert(
         ids=[f"chunk_{i}"],
         embeddings=[response["embeddings"][0]],
-        documents=[text_chunk]
+        documents=[text_chunk],
+        metadatas=[{"chunk": i}],
     )
 
-# 5. User query: vectorize and retrieve
-user_query = "Who earns $600?"
-query_embed = ollama_client.embed(model="nomic-embed-text", input=f"query: {user_query}")["embeddings"][0]
-results = collection.query(query_embeddings=[query_embed], n_results=1)
+# 5. Interactive user query loop
+print("\nAsk questions related to the context.")
+print("Type 'exit' to stop.\n")
 
-print("Most relevant chunk:")
-for doc in results["documents"][0]:
-    print(doc)
+while True:
+    query = input("Question: ").strip()
+    if not query:
+        continue
+    if query.lower() in {"exit", "quit"}:
+        print("Exiting.")
+        break
+
+    query_embed = remote_client.embed(model="nomic-embed-text", input=f"query: {query}")["embeddings"][0]
+    results = collection.query(query_embeddings=[query_embed], n_results=2)
+    matched_chunks = results["documents"][0]
+
+    if not matched_chunks:
+        print("No relevant context found.\n")
+        continue
+
+    full_context = "\n".join(matched_chunks)
+    print(f"\nRelevant Context:\n{full_context}")
+    print(f"\nBest Match:\n{matched_chunks[0]}\n")

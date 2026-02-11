@@ -1,6 +1,7 @@
 import requests
 from bs4 import BeautifulSoup
 from datetime import datetime
+import json
 
 # Target URL
 url = 'https://kathmandupost.com/'
@@ -50,7 +51,10 @@ for article_url in trending_articles_urls:
     })
 
 print(articles_data)
-# to crate json file as
-# with open('kathmandu_post_trending_articles.json', 'w', encoding='utf-8') as f:
-#     import json
-#     json.dump(articles_data, f, ensure_ascii=False, indent=4)
+# crate json file as
+# with open('kathmandu_post_trending_articles.json', 'a', encoding='utf-8') as f:
+#     for article in articles_data:
+#         f.write(json.dumps(article, ensure_ascii=False) + '\n')
+with open('kathmandu_post_trending_articles.json', 'r', encoding='utf-8') as f:
+    for line in f:
+        print(line.strip())

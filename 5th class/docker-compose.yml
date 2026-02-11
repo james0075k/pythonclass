@@ -14,14 +14,14 @@ services:
       resources:
         limits:
           cpus: "0.40"
-          memory: 4g
+          memory: 8g
 
     entrypoint: ["/bin/sh", "-c"]
     command: 
     - |
       ollama serve &
       sleep 5
-      ollama pull qwen2.5:3b
+      ollama pull qwen2.5:5b
       ollama pull nomic-embed-text
       wait
 

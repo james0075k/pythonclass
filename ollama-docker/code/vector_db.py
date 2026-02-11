@@ -21,8 +21,8 @@ with open('simple.txt', 'r') as f:
         if not content:
             continue
         
-        response = remote_client.embed(model='nomic-embed-text', input=content)
-        # response = remote_client.embed(model='nomic-embed-text', input=f"search_document: {content}")
+        # response = remote_client.embed(model='nomic-embed-text', input=content)
+        response = remote_client.embed(model='nomic-embed-text', input=f"search_document: {content}")
         
         embedding = response['embeddings'][0]
         collection.add(
@@ -35,13 +35,13 @@ with open('simple.txt', 'r') as f:
 print("Database built successfully!")
 
 # 3. Test Retrieval
-query = "How do I pay for parking?"
+query = "what is the process to get paid for parking?"
 
-query_embed = remote_client.embed(model='nomic-embed-text', input=query)['embeddings'][0]
-# query_embed = remote_client.embed(
-#     model='nomic-embed-text', 
-#     input=f"search_query: {query}"
-# )['embeddings'][0]
+# query_embed = remote_client.embed(model='nomic-embed-text', input=query)['embeddings'][0]
+query_embed = remote_client.embed(
+    model='nomic-embed-text', 
+    input=f"search_query: {query}"
+)['embeddings'][0]
 
 results = collection.query(
     query_embeddings=[query_embed],
